@@ -1,14 +1,15 @@
 "use client"
 import {useEffect, useRef } from "react";
 import Image from "next/image";
-import CanDo from "@/app/components/layouts/canDo"
-import BeautyRecomend from "./beautyRecomend";
-import FlashSale from "../UI/flashSale";
-import Categories from "./categories"
-import imgWeb1 from "../../../../public/img/imgHome/web1.jpg"
+
+import About from "@/app/components/layouts/about"
+import Discussion from "./discussion"
+import Event from "./event";
+
 import {motion} from "framer-motion"
 import VanilaTilt from "vanilla-tilt"
 import Link from "next/link";
+import imgWeb1 from "../../../../public/img/imgHome/web1.jpg"
 
 function Hero() {
   const tiltRef1 = useRef<HTMLDivElement>(null)
@@ -73,12 +74,10 @@ function Hero() {
         </div>
       </section>
 
-        <CanDo/>
-        <Categories/>
-        <FlashSale/>
-        <BeautyRecomend/>
+        <About/>
+        <Discussion/>
+        <Event/>
 
-      
     </div>
   );
 }
