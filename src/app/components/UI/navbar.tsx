@@ -1,5 +1,6 @@
 "use client";
 import React from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import BtnLogin from "./btnLogin"
@@ -10,6 +11,24 @@ import {motion} from "framer-motion"
 
 function Navbar() {
   const pathname = usePathname();
+
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      if (window.scrollY > 50){
+        setScrolled(true);
+      }else{
+        setScrolled(false);
+      }
+    }
+    window.addEventListener('scroll', handleScroll);
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    }
+  }, []);
+
   return (
     <div className="w-full flex flex-col items-center justify-center gap-3 fixed z-20">
       <motion.nav
@@ -23,8 +42,8 @@ function Navbar() {
           duration: 0.6
         }}
       
-      className="mt-5 w-11/12 rounded-lg py-4 h-20 flex items-center justify-between px-10 ">
-        <div className="pl-4 pr-2  flex items-center ">
+      className={` w-full rounded-lg pt-10 h-20 flex items-center justify-between px-10 ${scrolled ? 'backdrop-blur-sm' : 'backdrop-blur-none'}`}>
+        <div className={`pl-4 pr-2  flex items-center `}>
           <Link href="/">
           
           <h1 className="font-batharia text-3xl font-medium mr-28">
