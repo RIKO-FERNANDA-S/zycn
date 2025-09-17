@@ -3,7 +3,6 @@ import "./globals.css";
 import 'boxicons/css/boxicons.min.css';
 import Navbar from "@/app/components/UI/navbar";
 import Footer from "./components/UI/footer";
-import Seacrh from "./components/UI/seacrh";
 import { usePathname } from "next/navigation";
 
 
@@ -20,7 +19,7 @@ export default function RootLayout({children }: Readonly<{ children: React.React
   const pathname = usePathname();
   return (
     <html lang="en">
-      <body>
+      <body className="bg-white">
       {!disabledNavbar.includes(pathname) && <Navbar/>}
         {children}
         <Footer/>

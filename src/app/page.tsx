@@ -2,16 +2,15 @@ import { Metadata } from "next";
 import Hero from "./components/layouts/hero";
 
 export const metadata: Metadata = {
-  title: "GLAMOUR",
-  description: "Beauty And Fasion",
+  title: "Zycn",
+  description: "",
 };
 
 export default function Home() {
   return (
-    <div >
-      <main >
+      <main className="bg-white" >
         <Hero></Hero>
       </main>
-    </div>
+  
   );
 }

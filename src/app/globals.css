@@ -15,8 +15,9 @@ i,
 ul,
 li {
   font-family: "Poppins", sans-serif;
+  color: black;
 }
 
-body {
+/* body {
   background-color: #ffff;
-}
+} */

@@ -4,11 +4,11 @@ import React from 'react'
 
 function btnSignUp() {
   return (
-    <div className="flex py-2 px-5 items-center border rounded-xl text-white bg-btnNavbar ">
+    <main className="flex py-2 px-5 items-center border rounded-xl shadow-md bg-btnNavbar ">
       <Link href="/404">
-    <button className="mr-2">Sign Up</button>
+    <h1 className="mr-2 text-white">Sign Up</h1>
       </Link>
-  </div>
+  </main>
   )
 }
 
